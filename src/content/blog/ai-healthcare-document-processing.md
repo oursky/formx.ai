@@ -5,7 +5,8 @@ excerpt: "AI document processing is solving healthcare's biggest administrative 
 category: automation
 author: FormX
 date: 2026-06-19
-featured_image: "/images/blog/ai-healthcare-document-processing.png"
+featured_image: "/images/blog/ai-healthcare-document-processing.webp"
+og_image: "/images/blog/ai-healthcare-document-processing.png"
 featured_image_alt: "AI for Healthcare Document Processing"
 canonical_url: "/blog/ai-healthcare-document-processing"
 ---

@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/3.png"
+featured_image: "/images/blog/3.webp"
+og_image: "/images/blog/3.png"
 featured_image_alt: "AI OCR for SAP Invoice Automation: Streamline Your AP Workflow"
 canonical_url: "/blog/ai-ocr-for-sap-invoice-automation-streamline-your-ap-workflow/"
 ---

@@ -6,7 +6,8 @@ category: ocr-software
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/69773026e76eb298df0d87f8_formx_ABBYY-%26-UiPath-Alternatives-for-SAP-AP-Automation.png"
+featured_image: "/images/blog/69773026e76eb298df0d87f8_formx_ABBYY-%26-UiPath-Alternatives-for-SAP-AP-Automation.webp"
+og_image: "/images/blog/69773026e76eb298df0d87f8_formx_ABBYY-%26-UiPath-Alternatives-for-SAP-AP-Automation.png"
 featured_image_alt: "ABBYY & UiPath Alternatives for SAP AP Automation"
 canonical_url: "/blog/abbyy-uipath-alternatives-for-sap-ap-automation/"
 ---

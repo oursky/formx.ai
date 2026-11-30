@@ -6,7 +6,8 @@ category: ocr-software
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/659b5a70d30ee3a367016cdb_0105_formx_blog_featured.jpeg"
+featured_image: "/images/blog/659b5a70d30ee3a367016cdb_0105_formx_blog_featured.webp"
+og_image: "/images/blog/659b5a70d30ee3a367016cdb_0105_formx_blog_featured.jpeg"
 featured_image_alt: "Ditch the Manual Mayhem: Unveiling the Power of Invoice Scanning Software"
 canonical_url: "/blog/ditch-the-manual-mayhem-unveiling-the-power-of-invoice-scanning-software/"
 ---
@@ -38,7 +39,7 @@ Benefits Beyond Numbers:
 
 ## Modern Trends in Invoice Scanning: Beyond the Scan
 
-![Smartphone with glowing holographic document data structures illustrating AI-powered invoice scanning trends](/images/blog/659b5bc3133d5685dac64b4a_0105_formx_blog_2.jpeg)
+![Smartphone with glowing holographic document data structures illustrating AI-powered invoice scanning trends](/images/blog/659b5bc3133d5685dac64b4a_0105_formx_blog_2.webp)
 
 Modern Trends in Invoice Scanning: Beyond the Scan
 
@@ -96,7 +97,7 @@ These trends highlight the shift towards an intelligent, automated, and holistic
 
 ## FormX.ai: Capture Your Invoices and Unleash Document Processing Power
 
-![Person holding laptop surrounded by flying invoices and documents representing manual document chaos](/images/blog/659b5be7458eb201f120716c_0105_formx_blog_1.jpeg)
+![Person holding laptop surrounded by flying invoices and documents representing manual document chaos](/images/blog/659b5be7458eb201f120716c_0105_formx_blog_1.webp)
 
 FormX.ai: Capture Your Invoices and Unleash Document Processing Power
 

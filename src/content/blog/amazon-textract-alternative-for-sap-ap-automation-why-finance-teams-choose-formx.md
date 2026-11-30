@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/69b6cdebbdf83c9ba5704f21_1.png"
+featured_image: "/images/blog/69b6cdebbdf83c9ba5704f21_1.webp"
+og_image: "/images/blog/69b6cdebbdf83c9ba5704f21_1.png"
 featured_image_alt: "Amazon Textract Alternative for SAP AP Automation: Why Finance Teams Choose FormX"
 canonical_url: "/blog/amazon-textract-alternative-for-sap-ap-automation-why-finance-teams-choose-formx/"
 ---

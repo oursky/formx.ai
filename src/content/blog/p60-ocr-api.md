@@ -5,7 +5,8 @@ excerpt: "Learn how a P60 OCR API extracts structured data from UK P60 tax certi
 category: ocr-software
 author: FormX
 date: 2026-06-29
-featured_image: "/images/blog/p60-ocr-api-hero.png"
+featured_image: "/images/blog/p60-ocr-api-hero.webp"
+og_image: "/images/blog/p60-ocr-api-hero.png"
 featured_image_alt: "P60 OCR API: Extract Structured Data from P60 Forms (with Code Examples)"
 canonical_url: "/blog/p60-ocr-api/"
 ---

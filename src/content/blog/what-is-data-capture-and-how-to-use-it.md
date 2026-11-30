@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-21
 lastmod: 2026-04-18
-featured_image: "/images/blog/6386f0fa8857a30e9b41a208_Cover-min.jpeg"
+featured_image: "/images/blog/6386f0fa8857a30e9b41a208_Cover-min.webp"
+og_image: "/images/blog/6386f0fa8857a30e9b41a208_Cover-min.jpeg"
 featured_image_alt: "What Is Data Capture, and Why Do You Need it?"
 canonical_url: "/blog/what-is-data-capture-and-how-to-use-it/"
 ---
@@ -17,7 +18,7 @@ Data capture refers to the process or technologies that help businesses extract 
 
 In this blog post, we'll talk about the process of capturing data, the different methods of data capture, and solutions that can help businesses automate data capture.
 
-![Open filing cabinet drawer filled with indexed paper cards representing analog data storage](/images/blog/63679238a0bbe14047a3e046_Untitled.jpeg)
+![Open filing cabinet drawer filled with indexed paper cards representing analog data storage](/images/blog/63679238a0bbe14047a3e046_Untitled.webp)
 
 Data capture refers to extracting data from physical or digital documents, such as PDFs or images, and converting them into formats that computers can understand. Formats that computers can read include CSV (Comma-Separated Values), XML (Extensible Markup Language), and JSON (JavaScript Object Notation).
 

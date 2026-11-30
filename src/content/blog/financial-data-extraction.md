@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/64dee128c00fcf95a5069315_finance-calculator.jpeg"
+featured_image: "/images/blog/64dee128c00fcf95a5069315_finance-calculator.webp"
+og_image: "/images/blog/64dee128c00fcf95a5069315_finance-calculator.jpeg"
 featured_image_alt: "Automate Financial Data Extraction: Why Your Business Needs It"
 canonical_url: "/blog/financial-data-extraction/"
 ---

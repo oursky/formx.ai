@@ -6,7 +6,8 @@ category: ocr-software
 author: FormX
 date: 2026-05-10
 lastmod: 2026-07-07
-featured_image: "/images/blog/w2-ocr-api-hero.jpg"
+featured_image: "/images/blog/w2-ocr-api-hero.webp"
+og_image: "/images/blog/w2-ocr-api-hero.jpg"
 featured_image_alt: "W-2 OCR API: Automate W-2 Data Extraction at Scale"
 canonical_url: "/blog/w2-ocr-api/"
 ---

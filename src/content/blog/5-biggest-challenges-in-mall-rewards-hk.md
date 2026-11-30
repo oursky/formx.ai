@@ -5,7 +5,8 @@ excerpt: "In Hong Kong, shopping malls reward shoppers on receipts: show them, g
 category: guide
 author: FormX
 date: 2026-10-20
-featured_image: "/images/blog/mall-rewards-hero.jpg"
+featured_image: "/images/blog/mall-rewards-hero.webp"
+og_image: "/images/blog/mall-rewards-hero.jpg"
 featured_image_alt: "The 5 biggest challenges in automating mall rewards in Hong Kong: blurry receipts, points rules, duplicate claims, merchant code matching and line-item data"
 canonical_url: "/blog/5-biggest-challenges-in-mall-rewards-hk/"
 ---

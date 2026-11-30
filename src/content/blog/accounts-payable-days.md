@@ -6,7 +6,8 @@ category: accounting
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/64f5d4d37591e40f7e21d190_calculating-payables.jpeg"
+featured_image: "/images/blog/64f5d4d37591e40f7e21d190_calculating-payables.webp"
+og_image: "/images/blog/64f5d4d37591e40f7e21d190_calculating-payables.jpeg"
 featured_image_alt: "What Is Accounts Payable Days and How to Calculate It?"
 canonical_url: "/blog/accounts-payable-days/"
 ---
@@ -33,7 +34,7 @@ Accounts payable days is a financial ratio that illustrates the average number o
 
 Grasping the concept of AP days aids in assessing cash flow management, evaluating vendor relationships, and working capital optimization. Businesses can optimize their AP days and reap the benefits of efficient cash flow management by implementing strategies like renegotiating payment terms, streamlining the AP process, and leveraging AP automation.
 
-![AP Days formula: Average Accounts Payable divided by Cost of Goods Sold multiplied by Number of Days in Period](/images/blog/64f5e5d926243b1d596640b3_02-ap-days-formula-dpo.png)
+![AP Days formula: Average Accounts Payable divided by Cost of Goods Sold multiplied by Number of Days in Period](/images/blog/64f5e5d926243b1d596640b3_02-ap-days-formula-dpo.webp)
 
 To calculate accounts payable days, we use this formula:
 
@@ -61,7 +62,7 @@ The number of days in the period parameter usually aligns with your company's fi
 
 Businesses can accurately determine their AP Days and pinpoint potential areas for improvement or optimization in their cash flow management and supplier relationships by using the number of days in the period.
 
-![Accountant calculating days payable outstanding on a laptop in an office](/images/blog/64f5e5f3af3a6f9f116ead73_03-days-payable-outstanding-calculation.jpeg)
+![Accountant calculating days payable outstanding on a laptop in an office](/images/blog/64f5e5f3af3a6f9f116ead73_03-days-payable-outstanding-calculation.webp)
 
 Having explored the components of the AP days formula, we will now guide you through a step-by-step process to calculate this critical financial metric, including the payable turnover.
 

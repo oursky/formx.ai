@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/69ae4f7b2354e57aa812f48c_1.png"
+featured_image: "/images/blog/69ae4f7b2354e57aa812f48c_1.webp"
+og_image: "/images/blog/69ae4f7b2354e57aa812f48c_1.png"
 featured_image_alt: "Nanonets Alternative for Multi-Language AP Invoices: How FormX Handles Cross-Border Document Processing"
 canonical_url: "/blog/nanonets-alternative-for-multi-language-ap-invoices-how-formx-handles-cross-border-document-processing/"
 ---

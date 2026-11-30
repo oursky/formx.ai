@@ -6,7 +6,8 @@ category: accounting
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/64fadd484bdc22f2630dc852_kelly-sikkema-xoU52jUVUXA-unsplash.jpeg"
+featured_image: "/images/blog/64fadd484bdc22f2630dc852_kelly-sikkema-xoU52jUVUXA-unsplash.webp"
+og_image: "/images/blog/64fadd484bdc22f2630dc852_kelly-sikkema-xoU52jUVUXA-unsplash.jpeg"
 featured_image_alt: "Simplify Your Finances with QuickBooks Data Entry Automation"
 canonical_url: "/blog/quickbooks-data-entry/"
 ---

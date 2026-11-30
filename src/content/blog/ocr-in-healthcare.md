@@ -5,7 +5,8 @@ excerpt: "FormX.ai converts scanned and handwritten medical documents into struc
 category: ocr-software
 author: FormX
 date: 2026-06-19
-featured_image: "/images/blog/ocr-in-healthcare.png"
+featured_image: "/images/blog/ocr-in-healthcare.webp"
+og_image: "/images/blog/ocr-in-healthcare.png"
 featured_image_alt: "OCR in Healthcare"
 canonical_url: "/blog/ocr-in-healthcare"
 ---

@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/64ddeb1f4740b3e8a5afe883_info-extract-main.jpeg"
+featured_image: "/images/blog/64ddeb1f4740b3e8a5afe883_info-extract-main.webp"
+og_image: "/images/blog/64ddeb1f4740b3e8a5afe883_info-extract-main.jpeg"
 featured_image_alt: "What Is Information Extraction & How to Automate It in 2023?"
 canonical_url: "/blog/information-extraction/"
 ---
@@ -98,7 +99,7 @@ It’s an NLP information extraction technique that determines the emotional ton
 
 Another technique that supports the extraction of information is Dependency Graph. It's a visual representation that illustrates the relationships between elements in a system. It captures how words are connected based on their syntactic roles, such as subject, object, predicate, modifier, and more. Dependency graphs help reveal the underlying structure of a sentence and how its components interact.
 
-![Person typing on a laptop keyboard with an external monitor in the background](/images/blog/64ddfc95dfcd40149e7596d2_man-typing.jpeg)
+![Person typing on a laptop keyboard with an external monitor in the background](/images/blog/64ddfc95dfcd40149e7596d2_man-typing.webp)
 
 Some other benefits of IE using advanced techniques include:
 

@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/64fad4b01f9a1d9a5dc116d4_sheet.jpeg"
+featured_image: "/images/blog/64fad4b01f9a1d9a5dc116d4_sheet.webp"
+og_image: "/images/blog/64fad4b01f9a1d9a5dc116d4_sheet.jpeg"
 featured_image_alt: "Converting PDF to Database - A Comprehensive Guide"
 canonical_url: "/blog/pdf-to-database/"
 ---

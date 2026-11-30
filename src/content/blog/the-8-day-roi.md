@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/68cbc8bd02c99e9bf8f36827_Untitled-design.png"
+featured_image: "/images/blog/68cbc8bd02c99e9bf8f36827_Untitled-design.webp"
+og_image: "/images/blog/68cbc8bd02c99e9bf8f36827_Untitled-design.png"
 featured_image_alt: "The 8-Day ROI: How FormX AI-Powered Document Processing Slashes Costs & Frees Your Team"
 canonical_url: "/blog/the-8-day-roi/"
 ---
@@ -35,7 +36,7 @@ By integrating FormX AI-powered document processing, companies are seeing transf
 
 **Achieve Immediate ROI:** The most compelling argument for automation is its rapid return on investment. These efficiencies aren't realized over years; they are measured in days. Businesses are achieving a staggering **178% monthly return on investment** , **with the technology paying for itself in less than 8 business days.**
 
-![Infographic showing 80% reduction in processing time, 64% cost savings, and 8-day ROI](/images/blog/68cbc90f531fa2c72a41ada0_091802.png)
+![Infographic showing 80% reduction in processing time, 64% cost savings, and 8-day ROI](/images/blog/68cbc90f531fa2c72a41ada0_091802.webp)
 
 FormX improves these numbers by removing the human variable through a multi-step process that ensures high accuracy and reliability:
 

@@ -5,7 +5,8 @@ excerpt: "Nobody ever joined a high-growth company because they were excited to 
 category: automation
 author: FormX
 date: 2026-04-29
-featured_image: "/images/blog/consolidated-blogpost-10.jpg"
+featured_image: "/images/blog/consolidated-blogpost-10.webp"
+og_image: "/images/blog/consolidated-blogpost-10.jpg"
 featured_image_alt: "Data Entry Automation: The Enterprise Superpower Your Business Needs"
 canonical_url: "/blog/data-entry-automation-enterprise-superpower/"
 ---

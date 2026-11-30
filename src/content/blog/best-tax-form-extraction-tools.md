@@ -5,7 +5,8 @@ excerpt: "A comparison of the best tools for extracting data from W-2, P60, PAYG
 category: guide
 author: FormX
 date: 2026-06-01
-featured_image: "/images/blog/best-tax-form-extraction-tools.jpg"
+featured_image: "/images/blog/best-tax-form-extraction-tools.webp"
+og_image: "/images/blog/best-tax-form-extraction-tools.jpg"
 featured_image_alt: "Best Tax Form Extraction Tools in 2026"
 canonical_url: "/blog/best-tax-form-extraction-tools"
 ---

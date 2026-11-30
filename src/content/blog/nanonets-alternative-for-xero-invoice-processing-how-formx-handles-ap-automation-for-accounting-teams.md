@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/69b6cf0bf221b73c53a0e04e_3.png"
+featured_image: "/images/blog/69b6cf0bf221b73c53a0e04e_3.webp"
+og_image: "/images/blog/69b6cf0bf221b73c53a0e04e_3.png"
 featured_image_alt: "Nanonets Alternative for Xero Invoice Processing: How FormX Handles AP Automation for Accounting Teams"
 canonical_url: "/blog/nanonets-alternative-for-xero-invoice-processing-how-formx-handles-ap-automation-for-accounting-teams/"
 ---

@@ -5,7 +5,8 @@ excerpt: "A technical guide to ZUGFeRD extraction: how to pull structured XML fr
 category: automation
 author: FormX
 date: 2026-05-10
-featured_image: "/images/blog/zugferd-extraction-api-hero.jpg"
+featured_image: "/images/blog/zugferd-extraction-api-hero.webp"
+og_image: "/images/blog/zugferd-extraction-api-hero.jpg"
 featured_image_alt: "ZUGFeRD Extraction API: How to Parse XML from German E-Invoices"
 canonical_url: "/blog/zugferd-extraction-api/"
 ---

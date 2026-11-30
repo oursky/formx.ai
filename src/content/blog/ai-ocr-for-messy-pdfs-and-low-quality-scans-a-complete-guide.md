@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/698379bf643af4eaff9aa825_1.png"
+featured_image: "/images/blog/698379bf643af4eaff9aa825_1.webp"
+og_image: "/images/blog/698379bf643af4eaff9aa825_1.png"
 featured_image_alt: "AI OCR for Messy PDFs and Low-Quality Scans: A Complete Guide"
 canonical_url: "/blog/ai-ocr-for-messy-pdfs-and-low-quality-scans-a-complete-guide/"
 ---

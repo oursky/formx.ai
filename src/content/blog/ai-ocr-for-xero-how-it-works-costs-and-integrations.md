@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/3-69837b66.png"
+featured_image: "/images/blog/3-69837b66.webp"
+og_image: "/images/blog/3-69837b66.png"
 featured_image_alt: "AI OCR for Xero: How It Works, Costs, and Integrations"
 canonical_url: "/blog/ai-ocr-for-xero-how-it-works-costs-and-integrations/"
 ---

@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-14
 lastmod: 2026-06-26
-featured_image: "/images/blog/63478cc4c35fb8009d4571ff_1476340_PDF-Scraping-blog-post-images_1_101122.png"
+featured_image: "/images/blog/63478cc4c35fb8009d4571ff_1476340_PDF-Scraping-blog-post-images_1_101122.webp"
+og_image: "/images/blog/63478cc4c35fb8009d4571ff_1476340_PDF-Scraping-blog-post-images_1_101122.png"
 featured_image_alt: "PDF Scraping: How to Extract Data from PDFs"
 canonical_url: "/blog/pdf-scraping-extract-unstructured-data-from-pdfs/"
 ---

@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/64649016dd60f85227e5883a_insurance-claims.jpeg"
+featured_image: "/images/blog/64649016dd60f85227e5883a_insurance-claims.webp"
+og_image: "/images/blog/64649016dd60f85227e5883a_insurance-claims.jpeg"
 featured_image_alt: "Automated Claims Processing: How It Works & What Are The Benefits?"
 canonical_url: "/blog/automated-claims-processing/"
 ---
@@ -15,13 +16,13 @@ Although the insurance industry has long grappled with challenges related to slo
 
 In this blog post, we will take an in-depth look at the steps of insurance claims and explore the multitude of benefits that come with automating the claims processing workflow. We will also delve into the future prospects of claims process automation and how it can pave the way for a more streamlined and customer-centric insurance industry.
 
-![Flat illustration of health insurance concepts including a shield, medical clipboard, stethoscope, and person at computer](/images/blog/646491a25ae7c51a439ce02b_insurance-illustration.png)
+![Flat illustration of health insurance concepts including a shield, medical clipboard, stethoscope, and person at computer](/images/blog/646491a25ae7c51a439ce02b_insurance-illustration.webp)
 
 Before we get into automating the entire insurance claims processing workflow, we first must know what are the steps involved:
 
 While this traditional claims processing workflow has been a mainstay in the insurance industry, it is susceptible to challenges such as manual errors, delays in document handling, and inconsistent data extraction. By automating various stages of this process via different technologies such as robotic process automation, intelligent document processing, and more, insurance companies can overcome these challenges and streamline their claims processing operations to achieve higher accuracy, efficiency, and customer satisfaction. In the following sections, we will explore the benefits of automating claims processing and the steps involved in implementing this transformative approach.
 
-![Printed insurance policy document with terms and conditions on a desk beside glasses, pen, and calculator](/images/blog/646494e0a63778211f13d539_insurance-policy.jpeg)
+![Printed insurance policy document with terms and conditions on a desk beside glasses, pen, and calculator](/images/blog/646494e0a63778211f13d539_insurance-policy.webp)
 
 To automate claims processing, insurance businesses must start with automating data extraction from claim forms and the supporting documents. By leveraging intelligent document processing powered by machine learning and large language models like ChatGPT or GPT-4, insurance businesses can gain significant benefits. Let’s explore them in more detail:
 

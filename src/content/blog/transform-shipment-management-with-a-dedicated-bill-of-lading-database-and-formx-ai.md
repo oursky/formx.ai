@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-21
 lastmod: 2026-04-18
-featured_image: "/images/blog/BillofLadingDatabase_Featured.jpg"
+featured_image: "/images/blog/BillofLadingDatabase_Featured.webp"
+og_image: "/images/blog/BillofLadingDatabase_Featured.jpg"
 featured_image_alt: "Transforming Shipment Management with a Dedicated Bill of Lading Database and FormX.ai"
 canonical_url: "/blog/transform-shipment-management-with-a-dedicated-bill-of-lading-database-and-formx-ai/"
 ---
@@ -59,7 +60,7 @@ By transitioning from a paper-based or spreadsheet approach to a dedicated Bill 
 
 ## Why a Bill of Lading Database is Essential for Streamlined Shipment Management
 
-![Businesswoman viewing holographic shipping containers with digital network overlay](/images/blog/BillofLadingDatabase_1.jpg)
+![Businesswoman viewing holographic shipping containers with digital network overlay](/images/blog/BillofLadingDatabase_1.webp)
 
 While traditional methods like filing cabinets and spreadsheets might seem to get the job done initially, they can quickly become bottlenecks as your shipment volume grows. Here's why a dedicated bill of lading (BoL) database is a game-changer for efficient shipment management:
 
@@ -102,7 +103,7 @@ While traditional methods like filing cabinets and spreadsheets might seem to ge
 
 ## What is a Bill of Lading: The Cornerstone of Shipment Management
 
-![Logistics worker in hard hat and safety vest holding tablet at container yard](/images/blog/BillofLadingDatabase_2.jpg)
+![Logistics worker in hard hat and safety vest holding tablet at container yard](/images/blog/BillofLadingDatabase_2.webp)
 
 The bill of lading (BoL) is more than just a piece of paper; it's a critical document that plays a multifaceted role in the world of shipping. Let's delve deeper into its significance:
 
@@ -124,7 +125,7 @@ By encompassing these various functions, the BoL plays a vital role in ensuring 
 
 ## Bill of Lading Data Fields: A Roadmap for Efficient Shipment Management
 
-![Aerial view of logistics hub with trucks and connected IoT data network icons](/images/blog/BillofLadingDatabase_3.jpg)
+![Aerial view of logistics hub with trucks and connected IoT data network icons](/images/blog/BillofLadingDatabase_3.webp)
 
 A bill of lading (BoL) is a treasure trove of information, containing crucial details that map the entire journey of your shipment. Understanding the typical data fields included in a BoL empowers you to effectively manage your shipments and navigate potential issues. Let's explore some of the key data points you'll find on a BoL:
 
@@ -174,7 +175,7 @@ A bill of lading (BoL) is a treasure trove of information, containing crucial de
 
 ## Unleash Efficiency with FormX.ai's Bill of Lading Automation:
 
-![Warehouse worker using tablet with connected logistics automation icons in warehouse](/images/blog/BillofLadingDatabase_4.jpg)
+![Warehouse worker using tablet with connected logistics automation icons in warehouse](/images/blog/BillofLadingDatabase_4.webp)
 
 **Streamline your shipment management with a revolutionary approach to bill of lading (BoL) data handling:**
 

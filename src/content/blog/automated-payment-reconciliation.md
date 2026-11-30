@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/64f75f567fc86dc415d12b65_payment-reconcile-.jpeg"
+featured_image: "/images/blog/64f75f567fc86dc415d12b65_payment-reconcile-.webp"
+og_image: "/images/blog/64f75f567fc86dc415d12b65_payment-reconcile-.jpeg"
 featured_image_alt: "Elevate Business Efficiency with Automated Payment Reconciliation"
 canonical_url: "/blog/automated-payment-reconciliation/"
 ---
@@ -73,7 +74,7 @@ A way to speed things up while also guaranteeing more accuracy in the data is to
 
 <picture>
   <source srcset="/images/blog/64f7725c083e63d6bf18c972_pexels-mikhail-nilov-8297031.webp" type="image/webp" />
-  <img src="/images/blog/64f7725c083e63d6bf18c972_pexels-mikhail-nilov-8297031.jpeg" alt="" loading="lazy" />
+  <img src="/images/blog/64f7725c083e63d6bf18c972_pexels-mikhail-nilov-8297031.webp" alt="" loading="lazy" />
 </picture>
 
 There’s no denying how important payment reconciliation is in a business, but its accuracy is hugely shaped by the methods used to implement it. Traditionally, reconciling payments is done through manual data entry and processes, but this approach has many drawbacks to it:
