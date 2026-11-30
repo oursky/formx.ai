@@ -38,7 +38,7 @@ Navigating global tax rules with automated solutions.
 
 Invoice format requirements vary by region. Some countries mandate specific layouts, language usage, or additional data fields. Using software that can generate compliant invoice templates for different jurisdictions helps ensure acceptance.
 
-![Customizable invoice templates with logo and color options.](/images/blog/proxyimage-6808b06d.png)
+![Customizable invoice templates with logo and color options.](/images/blog/proxyimage-6808b06d-png.webp)
 
 Tailor invoices to meet regional compliance standards.
 

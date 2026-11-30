@@ -15,7 +15,8 @@
  *     frontmatter, .astro files, src/lib/*.ts, src/clark/*.html,
  *     public/js/*.js, src/styles/*.css) for /images/... .png/.jpg/.jpeg refs.
  *  2. Writes <name>.webp beside each original (resized to max width, never
- *     upscaled). The original PNG/JPEG stays on disk: other sites, search
+ *     upscaled), or <name>-<ext>.webp when <name>.webp is taken by a
+ *     different picture or a sibling PNG/JPEG shares the basename. The original PNG/JPEG stays on disk: other sites, search
  *     engines and old shares may hotlink it.
  *  3. Rewrites each reference to the .webp.
  *  4. og:image / twitter:image stay PNG/JPEG (LinkedIn and other scrapers
@@ -53,6 +54,12 @@ const EXCLUDE = [
   /\$\{/, // template literals; not a real path
 ];
 
+// Lines that set a share image: `og_image:` frontmatter, ogImage props,
+// SITE_DEFAULT_OG_IMAGE, twitter:image, og:image meta tags.
+const OG_PATTERN = String.raw`^.*(?:og_image|ogImage|OG_IMAGE|og:image|twitter:image|twitterImage).*$`;
+const OG_LINE = new RegExp(OG_PATTERN, 'gm');
+const OG_LINE_ONE = new RegExp(OG_PATTERN);
+
 function walk(dir, filter, out = []) {
   if (!existsSync(dir)) return out;
   for (const e of readdirSync(dir, { withFileTypes: true })) {
@@ -88,14 +95,14 @@ function resolveFile(ref) {
   return null;
 }
 
-const toWebpRef = (ref) => ref.replace(/\.(png|jpe?g)$/i, '.webp');
+const toWebpRef = (ref, suffix = '.webp') => ref.replace(/\.(png|jpe?g)$/i, suffix);
 
 // ---------- 1. collect refs ----------
 const refs = new Map(); // ref -> { file, sources:Set }
 const missing = new Map();
 for (const src of SOURCES) {
-  // og_image values stay PNG/JPEG on purpose.
-  const text = readFileSync(src, 'utf8').replace(/^\s*og_image\s*:.*$/gm, '');
+  // Share images (og:image / twitter:image) stay PNG/JPEG on purpose.
+  const text = readFileSync(src, 'utf8').replace(OG_LINE, '');
   const spaced = (text.match(RE_QUOTED) || []).filter((r) => /\s/.test(r) && resolveFile(r));
   const found = [...(text.match(RE_PLAIN) || []), ...spaced];
   for (const ref of found) {
@@ -117,9 +124,37 @@ let bytesBefore = 0;
 let bytesAfter = 0;
 const done = new Map(); // file -> result (a file can have several ref spellings)
 
+// Same picture? Compare tiny greyscale thumbnails flattened onto white, so
+// lossy re-encoding and soft alpha edges don't count as a difference.
+async function signature(file) {
+  return sharp(file).flatten({ background: '#ffffff' }).resize(16, 16, { fit: 'fill' }).greyscale().raw().toBuffer();
+}
+async function samePicture(a, b) {
+  const [x, y] = await Promise.all([signature(a), signature(b)]);
+  let d = 0;
+  for (let i = 0; i < x.length; i++) d += Math.abs(x[i] - y[i]);
+  return d / x.length <= 12;
+}
+
+// Pick the .webp name for an original. <name>.webp only when nothing else can
+// claim that name: no sibling PNG/JPEG with the same basename, and no existing
+// <name>.webp that shows a different picture. Otherwise <name>-<ext>.webp.
+// (Seven blog images were once swapped for unrelated pictures because
+// proxyimage.jpeg and an older proxyimage.webp shared a basename.)
+async function webpPathFor(file) {
+  const m = file.match(/^(.*)\.(png|jpe?g)$/i);
+  const [, base, ext] = m;
+  const plain = `${base}.webp`;
+  const siblings = ['png', 'jpg', 'jpeg', 'PNG', 'JPG', 'JPEG']
+    .map((e) => `${base}.${e}`)
+    .filter((f) => f !== file && existsSync(f));
+  const clash = siblings.length > 0 || (existsSync(plain) && !(await samePicture(file, plain)));
+  return clash ? `${base}-${ext.toLowerCase()}.webp` : plain;
+}
+
 async function convert(file) {
   if (done.has(file)) return done.get(file);
-  const webpFile = file.replace(/\.(png|jpe?g)$/i, '.webp');
+  const webpFile = await webpPathFor(file);
   const origSize = statSync(file).size;
   let webpSize;
   if (existsSync(webpFile) && !FORCE) {
@@ -133,14 +168,15 @@ async function convert(file) {
     webpSize = buf.length;
     if (!DRY_RUN && webpSize < origSize * (1 - MIN_SAVING)) writeFileSync(webpFile, buf);
   }
-  const res = { origSize, webpSize, ok: webpSize < origSize * (1 - MIN_SAVING) };
+  const suffix = webpFile.slice(file.replace(/\.(png|jpe?g)$/i, '').length); // ".webp" or "-png.webp"
+  const res = { origSize, webpSize, suffix, ok: webpSize < origSize * (1 - MIN_SAVING) };
   done.set(file, res);
   return res;
 }
 
 for (const [ref, { file }] of refs) {
   const r = await convert(file);
-  if (r.ok) accepted.set(ref, toWebpRef(ref));
+  if (r.ok) accepted.set(ref, toWebpRef(ref, r.suffix));
   else skipped.push([ref, r]);
 }
 for (const r of done.values()) {
@@ -173,7 +209,7 @@ for (const src of SOURCES) {
   // Rewrite every accepted ref, except on og_image lines.
   const lines = text.split('\n');
   for (let i = 0; i < lines.length; i++) {
-    if (/^\s*og_image\s*:/.test(lines[i])) continue;
+    if (OG_LINE_ONE.test(lines[i])) continue;
     for (const [ref, webpRef] of accepted) {
       if (!lines[i].includes(ref)) continue;
       lines[i] = lines[i].replace(new RegExp(escapeRe(ref) + '(?![\\w.])', 'g'), webpRef);

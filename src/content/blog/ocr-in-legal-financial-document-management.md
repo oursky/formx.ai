@@ -70,7 +70,7 @@ While OCR offers numerous benefits, its implementation comes with challenges:
 
 Legal and financial documents often have complex layouts, including tables, footnotes, and multiple columns. Advanced OCR solutions are required to accurately capture information from these diverse formats.
 
-![Comparison of OCR processing on complex tables in documents.](/images/blog/proxyimage-68020066.webp)
+![Comparison of OCR processing on complex tables in documents.](/images/blog/proxyimage-68020066-png.webp)
 
 Advanced OCR deciphers intricate document layouts.
 

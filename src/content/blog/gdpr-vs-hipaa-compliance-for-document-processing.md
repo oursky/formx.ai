@@ -36,7 +36,7 @@ GDPR and HIPAA: united in protecting sensitive data.
 
 However, there are notable differences:
 
-![Red keyboard key labeled 'Privacy' with a lock icon.](/images/blog/proxyimage-680200a6.webp)
+![Red keyboard key labeled 'Privacy' with a lock icon.](/images/blog/proxyimage-680200a6-jpeg.webp)
 
 Privacy: a critical focus in the digital age.
 
@@ -73,7 +73,7 @@ To meet the requirements of both GDPR and HIPAA, organizations should consider t
 
 Modern document management systems can significantly aid in achieving and maintaining compliance:
 
-![Rubber stamp labeled 'Compliance' placed on stacked documents.](/images/blog/proxyimage-680200a7.webp)
+![Rubber stamp labeled 'Compliance' placed on stacked documents.](/images/blog/proxyimage-680200a7-jpeg.webp)
 
 Document systems streamline compliance management.
 

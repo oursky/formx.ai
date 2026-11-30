@@ -20,7 +20,7 @@ These formats are designed to streamline invoicing processes, reduce errors, and
 
 XRechnung is a standardized format for electronic invoices in Germany. It is an XML-based semantic data model that complies with the European standard EN 16931.
 
-![Illustration of Germany map with handshake and paid invoice icon.](/images/blog/proxyimage-68020110.webp)
+![Illustration of Germany map with handshake and paid invoice icon.](/images/blog/proxyimage-68020110-jpeg.webp)
 
 XRechnung: Germany's standard for electronic invoicing.
 

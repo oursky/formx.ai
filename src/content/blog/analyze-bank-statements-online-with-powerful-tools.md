@@ -87,7 +87,7 @@ Advanced tools use artificial intelligence to:
 
 Review automatically generated reports that provide:
 
-![Configuration panel for automated security business reports.](/images/blog/proxyimage-67e20c50.webp)
+![Configuration panel for automated security business reports.](/images/blog/proxyimage-67e20c50-jpeg.webp)
 
 Streamline reporting with automated security reviews.
 

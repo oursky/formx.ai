@@ -72,7 +72,7 @@ AI speeds up invoice processing for better cash flow.
 
 [Automated invoice processing](/blog/the-guide-to-ai-accounting-automation-from-invoices-to-reconciliation/) creates a clear, auditable trail of all actions taken on each invoice. This enhances compliance with financial regulations and simplifies the audit process.
 
-![Zoomed-in view of a printed invoice with itemized details.](/images/blog/proxyimage-6808b014.webp)
+![Zoomed-in view of a printed invoice with itemized details.](/images/blog/proxyimage-6808b014-png.webp)
 
 Automated systems ensure compliance and audit readiness.
 

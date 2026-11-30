@@ -59,7 +59,7 @@ AI systems excel at identifying potential issues such as [duplicate invoices](/b
 
 This capability helps businesses maintain [regulatory compliance](<https://formx.ai/blog/formx-ai-achieves-iso-27001-soc-2-type-2-compliance-enhancing-data-security>) and [protect against fraud](/blog/protect-your-business-the-threat-of-fake-bank-statements-and-how-to-defend-yourself/) across different markets.
 
-![Person pointing at virtual icons for AML, compliance, and fraud.](/images/blog/proxyimage-6808af16.jpeg)
+![Person pointing at virtual icons for AML, compliance, and fraud.](/images/blog/proxyimage-6808af16-jpeg.webp)
 
 Tools to ensure compliance and prevent financial fraud.
 

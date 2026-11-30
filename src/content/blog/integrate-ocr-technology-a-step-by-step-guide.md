@@ -20,7 +20,7 @@ As organizations seek to modernize their operations, integrating OCR into existi
 
 Before embarking on OCR integration, it's essential to evaluate your current infrastructure and identify specific areas where OCR can add value. Consider the following:
 
-![OCR scanner processing a document with text displayed on a screen.](/images/blog/proxyimage.webp)
+![OCR scanner processing a document with text displayed on a screen.](/images/blog/proxyimage-jpeg.webp)
 
 Evaluating OCR: Unlocking efficiency in your workflow.
 
