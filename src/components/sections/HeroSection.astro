@@ -90,7 +90,9 @@ const {
         <div class="hero-image-block min-w-0">
           <img
             src={image.src}
-            loading="lazy"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
             width={image.width}
             height={image.height}
             alt={image.alt}
