@@ -1,19 +1,19 @@
 ---
-// Google Fonts loader - replaces Webflow's WebFont.load() approach
-// Loaded non-blocking to avoid render-blocking the initial paint
+// Self-hosted web fonts: the @font-face rules live in src/styles/fonts.css
+// (bundled into the page CSS), the font files are fingerprinted by Vite into
+// /_astro/. Preload the two faces almost every page renders above the fold
+// (latin Inter and Inter Tight, upright) so they arrive within the
+// font-display: optional block period. Keep these in sync with fonts.css.
+import '@/styles/fonts.css';
+import interUrl from '@fontsource-variable/inter/files/inter-latin-wght-normal.woff2?url';
+import interTightUrl from '@fontsource-variable/inter-tight/files/inter-tight-latin-wght-normal.woff2?url';
+
+interface Props {
+  // Pages that never render Inter Tight (the Clark pages) skip its preload.
+  preloadInterTight?: boolean;
+}
+const { preloadInterTight = true } = Astro.props;
 ---
 <link href="https://plausible.io" rel="preconnect" />
-<link href="https://fonts.googleapis.com" rel="preconnect" />
-<link href="https://fonts.gstatic.com" rel="preconnect" crossorigin />
-<link
-  rel="preload"
-  as="style"
-  href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=optional"
-  onload="this.onload=null;this.rel='stylesheet'"
-/>
-<noscript>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&display=optional"
-    rel="stylesheet"
-  />
-</noscript>
+<link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
+{preloadInterTight && <link rel="preload" href={interTightUrl} as="font" type="font/woff2" crossorigin />}

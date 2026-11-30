@@ -1,7 +1,8 @@
 ---
 // Renders one of the standalone Clark pages (src/clark/*.html) exactly as
-// approved: its own <head> content (CSS, fonts), <template> and scripts are
-// output untouched. The site's main CSS is deliberately NOT loaded here, so
+// approved: its own <head> content (CSS), <template> and scripts are output
+// untouched, except that its Google Fonts links are swapped for the same
+// fonts, self-hosted (see below). The site's main CSS is deliberately NOT loaded here, so
 // the design is not affected. Added on top: favicon, site analytics, cookie
 // banner, the site's SEO tags (canonical, Open Graph, Twitter) and the booking
 // form hook-up to Netlify Forms.
@@ -9,6 +10,8 @@ import Analytics from '@/components/head/Analytics.astro';
 import CookieConsent from '@/components/head/CookieConsent.astro';
 import SEO from '@/components/head/SEO.astro';
 import FontLoader from '@/components/head/FontLoader.astro';
+import '@/styles/clark-fonts.css';
+import clarkFontUrl from '@fontsource-variable/plus-jakarta-sans/files/plus-jakarta-sans-latin-wght-normal.woff2?url';
 import ClarkSiteFooter from '@/components/clark/ClarkSiteFooter.astro';
 import { prerenderClarkPage } from '@/lib/clark-prerender';
 import { toAbsoluteUrl } from '@/lib/constants';
@@ -41,7 +44,18 @@ const title = rawHead.match(TITLE_RE)?.[1]?.trim();
 const description = rawHead.match(DESC_RE)?.[1];
 if (!title || !description) throw new Error('ClarkPage: page <head> needs a <title> and <meta name="description">');
 const decode = (s: string) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
-const head = rawHead.replace(TITLE_RE, '').replace(DESC_RE, '');
+// The page's Google Fonts <link>s are dropped: the same fonts are self-hosted
+// via src/styles/clark-fonts.css. Fail the build if the page asks for a family
+// that file doesn't provide, so a design change can't go unnoticed.
+const GOOGLE_FONTS_LINK_RE = /<link\b[^>]*fonts\.(?:googleapis|gstatic)\.com[^>]*>\s*/gi;
+const SELF_HOSTED_CLARK_FONTS = ['Plus Jakarta Sans', 'Caveat'];
+for (const link of rawHead.match(GOOGLE_FONTS_LINK_RE) ?? []) {
+  for (const [, family] of link.matchAll(/family=([^:&"]+)/g)) {
+    const name = decodeURIComponent(family.replace(/\+/g, ' '));
+    if (!SELF_HOSTED_CLARK_FONTS.includes(name)) throw new Error(`ClarkPage: font "${name}" is not self-hosted; add it to src/styles/clark-fonts.css`);
+  }
+}
+const head = rawHead.replace(TITLE_RE, '').replace(DESC_RE, '').replace(GOOGLE_FONTS_LINK_RE, '');
 
 // Link preview images (public/images/clark/og/): a horizontal one (also used
 // by SEO.astro for og:image and twitter:image) and a square one, per page.
@@ -77,7 +91,8 @@ const body = rawBody.replace(PAGE_DIV, () => `<div id="page"><div data-clark-pre
     <meta property="og:image:height" content="2400" />
     <meta property="og:image:alt" content="FormX.ai Clark" />
     <meta property="og:site_name" content="FormX.ai" />
-    <FontLoader />
+    <FontLoader preloadInterTight={false} />
+    <link rel="preload" href={clarkFontUrl} as="font" type="font/woff2" crossorigin />
     <link href="/images/ui/Favicon_32x32.png" rel="shortcut icon" type="image/x-icon" />
     <link href="/images/ui/Favicon_256x256.png" rel="apple-touch-icon" />
     <Analytics />
