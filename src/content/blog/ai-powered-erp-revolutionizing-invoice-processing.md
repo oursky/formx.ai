@@ -104,7 +104,7 @@ AI advances bring predictive analytics to invoice processing.
 
 Additionally, blockchain technology could further enhance security and transparency in invoice management.
 
-![Blockchain ledger displaying invoice transactions.](/images/blog/proxyimage.svg/)
+![Blockchain ledger displaying invoice transactions.](/images/blog/proxyimage-blockchain-invoice.webp)
 
 Blockchain boosts security and transparency in invoicing.
 

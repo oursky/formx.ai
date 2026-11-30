@@ -4,6 +4,7 @@ description: "Custom models can now answer questions a document doesn't state di
 date: 2026-10-12
 tag: NEW FEATURES
 featured_image: "/images/whats-new/2026-10-12-custom-model-ai-analysis.webp"
+og_image: "/images/whats-new/2026-10-12-custom-model-ai-analysis.jpg"
 canonical_url: "/whats-new/2026-10-12-custom-model-ai-analysis/"
 ---
 

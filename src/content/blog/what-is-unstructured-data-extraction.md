@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-05-26
 lastmod: 2026-05-26
-featured_image: "/images/blog/what-is-unstructured-data-extraction.jpeg"
+featured_image: "/images/blog/64ffcf78a78b4438289d6e4e_unstructured-data.webp"
+og_image: "/images/blog/64ffcf78a78b4438289d6e4e_unstructured-data.jpeg"
 featured_image_alt: "What Is Unstructured Data Extraction and How Does It Work?"
 canonical_url: "/blog/what-is-unstructured-data-extraction/"
 ---

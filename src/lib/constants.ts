@@ -6,7 +6,7 @@ export function toAbsoluteUrl(pathOrUrl: string): string {
 }
 export const SITE_NAME = 'FormX.ai';
 export const SITE_DEFAULT_OG_IMAGE =
-  '/images/ui/og_image.webp';
+  '/images/ui/og_image.jpg';
 export const GOOGLE_VERIFICATION = 'zDO8f7LILx_udzPGcBN2_mqeLPUMMmPcuJgwjppm_jg';
 export const SIGNUP_URL = 'https://formextractorai.com/signup';
 export const DEMO_CALENDLY_URL = 'https://calendly.com/d/cssd-shv-wys/formx-ai-demo';
