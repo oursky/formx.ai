@@ -9,9 +9,11 @@ interface Props {
   tag: string;
   tagHref: string;
   date: Date;
+  /** Load the image eagerly (use for cards in the first visible row). */
+  eager?: boolean;
 }
 
-const { href, title, image, imageAlt, tag, tagHref, date } = Astro.props;
+const { href, title, image, imageAlt, tag, tagHref, date, eager = false } = Astro.props;
 ---
 
 <div class="card blog-post">
@@ -21,7 +23,10 @@ const { href, title, image, imageAlt, tag, tagHref, date } = Astro.props;
         src={image}
         alt={imageAlt || title}
         class="image card-blog-post-featured img-fluid-block"
-        loading="eager"
+        width="405"
+        height="230"
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
       />
     </div>
   </a>

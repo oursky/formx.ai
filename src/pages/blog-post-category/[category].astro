@@ -58,8 +58,8 @@ const categories = Object.entries(CATEGORY_LABELS);
   <div class="section blog-posts-section">
     <div class="container-default w-container">
       <div class="blog-post-grid">
-        {posts.map((post) => (
-          <BlogCard {post} />
+        {posts.map((post, i) => (
+          <BlogCard {post} eager={i < 3} />
         ))}
       </div>
     </div>

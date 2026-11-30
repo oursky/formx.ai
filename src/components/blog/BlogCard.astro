@@ -5,9 +5,11 @@ import { formatDate, CATEGORY_LABELS } from '@/lib/blog';
 interface Props {
   post: BlogPost;
   headingLevel?: 'h2' | 'h3';
+  /** Load the image eagerly (use for cards in the first visible row). */
+  eager?: boolean;
 }
 
-const { post, headingLevel = 'h3' } = Astro.props;
+const { post, headingLevel = 'h3', eager = false } = Astro.props;
 const { title, featured_image, featured_image_alt, category, excerpt, date } = post.data;
 const formattedDate = formatDate(date);
 const categoryLabel = CATEGORY_LABELS[category] ?? category;
@@ -21,7 +23,10 @@ const Heading = headingLevel;
         src={featured_image}
         alt={featured_image_alt || title}
         class="image card-blog-post-featured img-fluid-block"
-        loading="eager"
+        width="405"
+        height="230"
+        loading={eager ? 'eager' : 'lazy'}
+        decoding="async"
       />
     </div>
   </a>

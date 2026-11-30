@@ -1,10 +1,16 @@
 import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import tailwindcss from '@tailwindcss/vite';
+import { satteri } from '@astrojs/markdown-satteri';
+import { lazyImagesPlugin } from './src/lib/lazy-images-plugin.mjs';
 
 export default defineConfig({
   site: 'https://www.formx.ai',
   trailingSlash: 'always',
+  markdown: {
+    // Lazy-load images in Markdown bodies (hero images live in the layouts).
+    processor: satteri({ hastPlugins: [lazyImagesPlugin] }),
+  },
   vite: {
     plugins: [tailwindcss()],
   },
