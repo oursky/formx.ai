@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/67cfd83993a5f3113f7aea2b_PDFtoUBL_de.jpeg"
+featured_image: "/images/blog/67cfd83993a5f3113f7aea2b_PDFtoUBL_de.webp"
+og_image: "/images/blog/67cfd83993a5f3113f7aea2b_PDFtoUBL_de.jpeg"
 featured_image_alt: "Von Papier zur XML Rechnung: Digitale E-Rechnungen mit FormX transformieren"
 canonical_url: "/blog/von-papier-zur-xml-rechnung-digitale-e-rechnungen-mit-formx-transformieren/"
 ---

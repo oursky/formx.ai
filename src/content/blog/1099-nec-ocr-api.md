@@ -5,7 +5,8 @@ excerpt: "Learn how a 1099-NEC OCR API extracts structured data from 1099-NEC ta
 category: ocr-software
 author: FormX
 date: 2026-06-29
-featured_image: "/images/blog/1099-nec-ocr-api-hero.png"
+featured_image: "/images/blog/1099-nec-ocr-api-hero.webp"
+og_image: "/images/blog/1099-nec-ocr-api-hero.png"
 featured_image_alt: "1099-NEC OCR API: Extract Contractor Payment Data from PDF to JSON"
 canonical_url: "/blog/1099-nec-ocr-api/"
 ---

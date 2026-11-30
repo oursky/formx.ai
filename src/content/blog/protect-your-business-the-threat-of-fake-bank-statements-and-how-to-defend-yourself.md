@@ -6,7 +6,8 @@ category: accounting
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/65c497f25a6daa7152c43596_FakeBankStatement_Featured.jpeg"
+featured_image: "/images/blog/65c497f25a6daa7152c43596_FakeBankStatement_Featured.webp"
+og_image: "/images/blog/65c497f25a6daa7152c43596_FakeBankStatement_Featured.jpeg"
 featured_image_alt: "Protect Your Business: The Threat of Fake Bank Statements and How to Defend Yourself"
 canonical_url: "/blog/protect-your-business-the-threat-of-fake-bank-statements-and-how-to-defend-yourself/"
 ---
@@ -15,7 +16,7 @@ In today's digital world, fraudsters are constantly devising new ways to exploit
 
 ## Understanding the Risks:
 
-![Stacks of coins of varying heights in front of a classical bank building facade](/images/blog/65c4982cdc14796ce2e009d7_FakeBankStatement_2.jpeg)
+![Stacks of coins of varying heights in front of a classical bank building facade](/images/blog/65c4982cdc14796ce2e009d7_FakeBankStatement_2.webp)
 
 Understanding the Risks
 
@@ -33,7 +34,7 @@ By understanding these far-reaching consequences, businesses can appreciate the 
 
 ## 3 Steps to Unmask the Deception: Spotting Edited Bank Statements
 
-![Bank statement document with a pen resting on it, glasses and calculator in the background](/images/blog/65c4980d8589fed620e0fcf4_FakeBankStatement_1.jpeg)
+![Bank statement document with a pen resting on it, glasses and calculator in the background](/images/blog/65c4980d8589fed620e0fcf4_FakeBankStatement_1.webp)
 
 3 Steps to Unmask the Deception: Spotting Edited Bank Statements
 
@@ -67,7 +68,7 @@ Step 3: Leverage Technology:
 
 ## The Cost of Falling Victim:
 
-![Distressed man holding his head at a laptop surrounded by scattered banknotes and coins](/images/blog/65c4984ad7187db51fd410ef_FakeBankStatement_3.jpeg)
+![Distressed man holding his head at a laptop surrounded by scattered banknotes and coins](/images/blog/65c4984ad7187db51fd410ef_FakeBankStatement_3.webp)
 
 The Cost of Falling Victim
 
@@ -81,7 +82,7 @@ The consequences of failing to detect a fake bank statement can be severe:
 
 ## Proactive Defense: Building a Fortress Against Deception
 
-![Small figure standing at the entrance of a massive stone labyrinth representing security challenges](/images/blog/65c4990647767cd51681488a_FakeBankStatement_4.jpeg)
+![Small figure standing at the entrance of a massive stone labyrinth representing security challenges](/images/blog/65c4990647767cd51681488a_FakeBankStatement_4.webp)
 
 Proactive Defense: Building a Fortress Against Deception
 

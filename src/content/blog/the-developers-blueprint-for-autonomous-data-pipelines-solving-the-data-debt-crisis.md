@@ -5,7 +5,8 @@ excerpt: "Eliminate \"Data Debt\" by transforming unstructured PDFs and images i
 category: ocr-software
 author: FormX
 date: 2026-04-15
-featured_image: "/images/blog/Screenshot-2026-04-15-at-2.11.56 PM.png"
+featured_image: "/images/blog/Screenshot-2026-04-15-at-2.11.56 PM.webp"
+og_image: "/images/blog/Screenshot-2026-04-15-at-2.11.56 PM.png"
 featured_image_alt: "The Developer\u2019s Blueprint for Autonomous Data Pipelines: Solving the \"Data Debt\" Crisis"
 canonical_url: "/blog/the-developers-blueprint-for-autonomous-data-pipelines-solving-the-data-debt-crisis/"
 ---

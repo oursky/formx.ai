@@ -5,7 +5,8 @@ excerpt: "FormX AI Code Mapping automatically matches extracted document values 
 category: automation
 author: FormX
 date: 2026-08-12
-featured_image: "/images/blog/ai-code-mapping-hero.jpg"
+featured_image: "/images/blog/ai-code-mapping-hero.webp"
+og_image: "/images/blog/ai-code-mapping-hero.jpg"
 featured_image_alt: "FormX AI Code Mapping matching tenant, provider, and cost center codes across shopping mall, insurance claim, and finance documents"
 canonical_url: "/blog/stop-matching-codes-by-hand-how-formx-ai-code-mapping-works/"
 ---

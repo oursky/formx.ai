@@ -5,7 +5,8 @@ excerpt: "Learn how to convert a photo of a W-2, P60, PAYG summary, or 1099-NEC 
 category: guide
 author: FormX
 date: 2026-06-01
-featured_image: "/images/blog/convert-tax-form-photo-to-excel.jpg"
+featured_image: "/images/blog/convert-tax-form-photo-to-excel.webp"
+og_image: "/images/blog/convert-tax-form-photo-to-excel.jpg"
 featured_image_alt: "How to Convert a Tax Form Photo to Excel"
 canonical_url: "/blog/convert-tax-form-photo-to-excel"
 ---

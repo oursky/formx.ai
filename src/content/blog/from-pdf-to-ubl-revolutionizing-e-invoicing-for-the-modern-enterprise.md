@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/67cfd7d3932f725c009643e6_PDFtoUBL_en.jpeg"
+featured_image: "/images/blog/67cfd7d3932f725c009643e6_PDFtoUBL_en.webp"
+og_image: "/images/blog/67cfd7d3932f725c009643e6_PDFtoUBL_en.jpeg"
 featured_image_alt: "From PDF to UBL: Revolutionizing E-Invoicing for the Modern Enterprise"
 canonical_url: "/blog/from-pdf-to-ubl-revolutionizing-e-invoicing-for-the-modern-enterprise/"
 ---

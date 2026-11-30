@@ -6,7 +6,8 @@ category: accounting
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/68074a27b314adec39007417_ZUGFeRD-%26-Factur-X_-Your-Guide-to-E-Invoice-Compliance.jpeg"
+featured_image: "/images/blog/68074a27b314adec39007417_ZUGFeRD-%26-Factur-X_-Your-Guide-to-E-Invoice-Compliance.webp"
+og_image: "/images/blog/68074a27b314adec39007417_ZUGFeRD-%26-Factur-X_-Your-Guide-to-E-Invoice-Compliance.jpeg"
 featured_image_alt: "ZUGFeRD & Factur-X: Your Guide to E-Invoice Compliance"
 canonical_url: "/blog/zugferd-factur-x-your-guide-to-e-invoice-compliance/"
 ---
@@ -15,7 +16,7 @@ ZUGFeRD and Factur-X are hybrid electronic invoice formats that combine PDF and 
 
 These formats comply with the European standard EN 16931, which regulates [electronic invoicing for public sector customers (B2G)](/blog/ditch-the-manual-mayhem-unveiling-the-power-of-invoice-scanning-software/).
 
-![Global map with red dotted lines connecting regions and a paid invoice icon.](/images/blog/proxyimage-68074a42.jpeg)
+![Global map with red dotted lines connecting regions and a paid invoice icon.](/images/blog/proxyimage-68074a42.webp)
 
 EN 16931: Standardizing electronic invoices worldwide.
 

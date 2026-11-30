@@ -5,7 +5,8 @@ excerpt: "KYB verification is the slowest stage of partner onboarding for most t
 category: guide
 author: FormX
 date: 2026-10-09
-featured_image: "/images/blog/kyb-onboarding-hero.jpg"
+featured_image: "/images/blog/kyb-onboarding-hero.webp"
+og_image: "/images/blog/kyb-onboarding-hero.jpg"
 featured_image_alt: "Why KYB onboarding takes weeks: 5 challenges in verifying business documents and how AI helps"
 canonical_url: "/blog/why-kyb-onboarding-takes-weeks-5-challenges/"
 ---

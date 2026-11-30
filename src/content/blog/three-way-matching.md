@@ -6,7 +6,8 @@ category: accounting
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/6527c3d5c597a48dc0e726fc_accounting-calculate.jpeg"
+featured_image: "/images/blog/6527c3d5c597a48dc0e726fc_accounting-calculate.webp"
+og_image: "/images/blog/6527c3d5c597a48dc0e726fc_accounting-calculate.jpeg"
 featured_image_alt: "What Is 3-Way Matching in Accounts Payable? How to Automate It with AI?"
 canonical_url: "/blog/three-way-matching/"
 ---
@@ -82,7 +83,7 @@ In an audit, transactions and the paper trail behind them will be checked with a
 
 All that triple-checking brings with it a massive advantage in better preparing businesses for audits as each transaction will then have a clear trail of documentation to support it.
 
-![Woman using a calculator beside a stack of invoice documents on a desk](/images/blog/6527c59481cc9dc76d401a72_woman-calculating.jpeg)
+![Woman using a calculator beside a stack of invoice documents on a desk](/images/blog/6527c59481cc9dc76d401a72_woman-calculating.webp)
 
 As you’ve probably noticed by now, 3-way matching in accounts payable is not a simple task. Going through three different documents and making sure that all necessary details line up has traditionally required staff to sit for hours painstakingly going through each document and inputting it to a central system.
 

@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/6992ff0a91bc9a661658443c_4.png"
+featured_image: "/images/blog/6992ff0a91bc9a661658443c_4.webp"
+og_image: "/images/blog/6992ff0a91bc9a661658443c_4.png"
 featured_image_alt: "Receipt OCR for Loyalty Programs: How Malls and Retailers Automate Receipt Processing"
 canonical_url: "/blog/receipt-ocr-for-loyalty-programs-how-malls-and-retailers-automate-receipt-processing/"
 ---

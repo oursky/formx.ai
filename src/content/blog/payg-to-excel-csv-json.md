@@ -6,7 +6,8 @@ category: ocr-software
 author: FormX
 date: 2026-07-07
 lastmod: 2026-07-07
-featured_image: "/images/blog/payg-to-excel-csv-json-hero.png"
+featured_image: "/images/blog/payg-to-excel-csv-json-hero.webp"
+og_image: "/images/blog/payg-to-excel-csv-json-hero.png"
 featured_image_alt: "PAYG to Excel, CSV, and JSON: Extract and Convert PAYG Summary Data"
 canonical_url: "/blog/payg-to-excel-csv-json/"
 draft: false

@@ -5,7 +5,8 @@ excerpt: "Learn how a PAYG OCR API extracts structured data from Australian PAYG
 category: ocr-software
 author: FormX
 date: 2026-06-29
-featured_image: "/images/blog/payg-ocr-api-hero.png"
+featured_image: "/images/blog/payg-ocr-api-hero.webp"
+og_image: "/images/blog/payg-ocr-api-hero.png"
 featured_image_alt: "PAYG Payment Summary OCR API: Extract Australian Tax Data with Structured JSON"
 canonical_url: "/blog/payg-ocr-api/"
 ---

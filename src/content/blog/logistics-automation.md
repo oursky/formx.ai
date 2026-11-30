@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/6513dde3575b03aba97d7543_logistics-featured.jpeg"
+featured_image: "/images/blog/6513dde3575b03aba97d7543_logistics-featured.webp"
+og_image: "/images/blog/6513dde3575b03aba97d7543_logistics-featured.jpeg"
 featured_image_alt: "Top Logistics Automation Systems You Should Implement"
 canonical_url: "/blog/logistics-automation/"
 ---
@@ -59,7 +60,7 @@ Logistics automation equips you with the agility and efficiency to outperform co
 
 Logistics automation serves as a linchpin for modern businesses. It offers an array of benefits that extend from operational efficiency to customer satisfaction, making it indispensable in today's volatile market landscape.
 
-![Yellow forklift moving past tall orange storage racks filled with boxes in a warehouse](/images/blog/6513e16485cccf8c5e919c90_warehouse.jpeg)
+![Yellow forklift moving past tall orange storage racks filled with boxes in a warehouse](/images/blog/6513e16485cccf8c5e919c90_warehouse.webp)
 
 In an era where efficiency and speed are paramount, logistics companies are turning to automation systems to stay ahead. Here are some of the top automation solutions you can implement today to upgrade your logistics and supply chain operations.
 

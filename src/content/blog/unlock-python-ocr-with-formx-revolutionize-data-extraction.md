@@ -6,7 +6,8 @@ category: ocr-software
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/67d3e9eef6f676bd7ce20ec9_PythonOCR.jpeg"
+featured_image: "/images/blog/67d3e9eef6f676bd7ce20ec9_PythonOCR.webp"
+og_image: "/images/blog/67d3e9eef6f676bd7ce20ec9_PythonOCR.jpeg"
 featured_image_alt: "Unlock Python OCR with FormX \u2013 Revolutionize Data Extraction"
 canonical_url: "/blog/unlock-python-ocr-with-formx-revolutionize-data-extraction/"
 ---

@@ -6,7 +6,8 @@ category: ocr-software
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/69837b08a4b35b55006449ca_2.png"
+featured_image: "/images/blog/69837b08a4b35b55006449ca_2.webp"
+og_image: "/images/blog/69837b08a4b35b55006449ca_2.png"
 featured_image_alt: "OCR and Invoice Scanning Software for QuickBooks"
 canonical_url: "/blog/ocr-and-invoice-scanning-software-for-quickbooks/"
 ---

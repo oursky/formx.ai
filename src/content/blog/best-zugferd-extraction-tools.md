@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-06-29
 lastmod: 2026-07-07
-featured_image: "/images/blog/best-zugferd-extraction-tools-hero.png"
+featured_image: "/images/blog/best-zugferd-extraction-tools-hero.webp"
+og_image: "/images/blog/best-zugferd-extraction-tools-hero.png"
 featured_image_alt: "Best ZUGFeRD Extraction Tools in 2026 (API, Bulk & Free Options)"
 canonical_url: "/blog/best-zugferd-extraction-tools/"
 ---

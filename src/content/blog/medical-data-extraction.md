@@ -5,7 +5,8 @@ excerpt: "Medical data extraction converts clinical notes, lab reports, and scan
 category: guide
 author: FormX
 date: 2026-06-19
-featured_image: "/images/blog/medical-data-extraction.png"
+featured_image: "/images/blog/medical-data-extraction.webp"
+og_image: "/images/blog/medical-data-extraction.png"
 featured_image_alt: "Medical Data Extraction Guide"
 canonical_url: "/blog/medical-data-extraction"
 ---

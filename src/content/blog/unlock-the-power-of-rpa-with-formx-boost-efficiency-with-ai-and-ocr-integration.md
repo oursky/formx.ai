@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/67a19948e6e2aec0700df649_RPA.jpeg"
+featured_image: "/images/blog/67a19948e6e2aec0700df649_RPA.webp"
+og_image: "/images/blog/67a19948e6e2aec0700df649_RPA.jpeg"
 featured_image_alt: "Unlock the Power of RPA with FormX: Boost Efficiency with AI and OCR Integration"
 canonical_url: "/blog/unlock-the-power-of-rpa-with-formx-boost-efficiency-with-ai-and-ocr-integration/"
 ---

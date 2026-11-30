@@ -5,7 +5,8 @@ excerpt: "75% of AP departments already use AI or automation, yet only 32.6% of 
 category: guide
 author: FormX
 date: 2026-09-14
-featured_image: "/images/blog/ap-automation-challenges-hero.jpg"
+featured_image: "/images/blog/ap-automation-challenges-hero.webp"
+og_image: "/images/blog/ap-automation-challenges-hero.jpg"
 featured_image_alt: "The 5 biggest challenges in AP automation: bundled invoice files, GL coding, non-PO invoices, invoice fraud, and AP reporting"
 canonical_url: "/blog/the-5-biggest-challenges-in-ap-automation/"
 ---

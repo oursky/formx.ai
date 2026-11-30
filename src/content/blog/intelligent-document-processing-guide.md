@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/6501ee75ba44854e91c682ed_piles-of-documents.jpeg"
+featured_image: "/images/blog/6501ee75ba44854e91c682ed_piles-of-documents.webp"
+og_image: "/images/blog/6501ee75ba44854e91c682ed_piles-of-documents.jpeg"
 featured_image_alt: "What Is Intelligent Document Processing: A Complete Guide"
 canonical_url: "/blog/intelligent-document-processing-guide/"
 ---
@@ -36,7 +37,7 @@ Machine Learning (ML) is at the heart of Intelligent Document Processing (IDP), 
 
 Conversely, Unsupervised Learning within IDP brings forth the power to discern latent patterns and relationships within unstructured documents. This dual application of Supervised and Unsupervised Learning within IDP dramatically contributes to its versatility.
 
-![Flowchart showing five IDP stages: Data Capture, Pre-processing, Data Extraction, Data Validation, and Integration](/images/blog/62341d2c8e591561e939be79_stages-of-idp.png)
+![Flowchart showing five IDP stages: Data Capture, Pre-processing, Data Extraction, Data Validation, and Integration](/images/blog/62341d2c8e591561e939be79_stages-of-idp.webp)
 
 Here's the step-by-step guide on the workflow of IDP:
 

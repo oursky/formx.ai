@@ -5,7 +5,8 @@ excerpt: "PDF bank statements were designed to be un-editable to prevent fraud, 
 category: automation
 author: FormX
 date: 2026-04-29
-featured_image: "/images/blog/consolidated-blogpost-12.png"
+featured_image: "/images/blog/consolidated-blogpost-12.webp"
+og_image: "/images/blog/consolidated-blogpost-12.png"
 featured_image_alt: "Data Prison Break: OCR Accounting Automated Workflows are the Future of Finance"
 canonical_url: "/blog/ocr-accounting-automated-workflows-future-finance/"
 ---

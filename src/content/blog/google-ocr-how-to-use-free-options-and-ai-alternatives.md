@@ -5,7 +5,8 @@ excerpt: "Learn how to use Google OCR, explore free options, and discover how Fo
 category: ocr-software
 author: FormX
 date: 2026-04-18
-featured_image: "/images/blog/66c5ab82038660dde825433f_GoogleOCR_featured.jpeg"
+featured_image: "/images/blog/66c5ab82038660dde825433f_GoogleOCR_featured.webp"
+og_image: "/images/blog/66c5ab82038660dde825433f_GoogleOCR_featured.jpeg"
 featured_image_alt: "Google OCR: How to Use, Free Options, and AI Alternatives"
 canonical_url: "/blog/google-ocr-how-to-use-free-options-and-ai-alternatives/"
 ---
@@ -34,7 +35,7 @@ Google Drive provides a user-friendly approach to basic OCR tasks. Here's how to
 
 
 
-![Google Drive My Drive file list showing folders for Marketing, Design, Sales, and other projects](/images/blog/66c5b02481938240409816c0_GoogleOCR_1.jpeg)
+![Google Drive My Drive file list showing folders for Marketing, Design, Sales, and other projects](/images/blog/66c5b02481938240409816c0_GoogleOCR_1.webp)
 
 While convenient, Google Drive OCR has limitations. It works best with clear, simple images and may struggle with complex layouts, low-quality images, or handwritten text.
 

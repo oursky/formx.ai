@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/Screenshot-2026-04-13-at-10.16.40 PM.png"
+featured_image: "/images/blog/Screenshot-2026-04-13-at-10.16.40 PM.webp"
+og_image: "/images/blog/Screenshot-2026-04-13-at-10.16.40 PM.png"
 featured_image_alt: "Breaking the Paper Bottleneck: How an Invoice OCR API and RPA Supercharge Modern Finance"
 ---
 

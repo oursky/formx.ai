@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/6993000979878da6cfbe4155_1.png"
+featured_image: "/images/blog/6993000979878da6cfbe4155_1.webp"
+og_image: "/images/blog/6993000979878da6cfbe4155_1.png"
 featured_image_alt: "Bank Statement OCR: Automate Data Extraction for Accounting Teams"
 canonical_url: "/blog/bank-statement-ocr-automate-data-extraction-for-accounting-teams/"
 ---

@@ -3,7 +3,8 @@ title: "FormX public endpoint IP addresses are changing"
 description: "If your network allowlists FormX by IP, update your firewall or egress rules before the January 2027 DNS cutover. Hostnames, API paths, and tokens are not changing."
 date: 2026-11-25
 tag: ANNOUNCEMENT
-featured_image: "/images/whats-new/2026-11-25-public-endpoint-ip-change.png"
+featured_image: "/images/whats-new/2026-11-25-public-endpoint-ip-change.webp"
+og_image: "/images/whats-new/2026-11-25-public-endpoint-ip-change.png"
 canonical_url: "/whats-new/2026-11-25-public-endpoint-ip-change/"
 ---
 

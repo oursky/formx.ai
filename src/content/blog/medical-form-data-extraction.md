@@ -5,7 +5,8 @@ excerpt: "Manual data entry from medical forms costs healthcare teams thousands 
 category: guide
 author: FormX
 date: 2026-06-14
-featured_image: "/images/blog/medical-form-data-extraction.png"
+featured_image: "/images/blog/medical-form-data-extraction.webp"
+og_image: "/images/blog/medical-form-data-extraction.png"
 featured_image_alt: "Medical Form Data Extraction"
 canonical_url: "/blog/medical-form-data-extraction"
 ---

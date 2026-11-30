@@ -5,7 +5,8 @@ excerpt: "Automating medical document processing reduces manual data entry, elim
 category: automation
 author: FormX
 date: 2026-06-14
-featured_image: "/images/blog/automate-medical-document-processing.png"
+featured_image: "/images/blog/automate-medical-document-processing.webp"
+og_image: "/images/blog/automate-medical-document-processing.png"
 featured_image_alt: "Automate Medical Document Processing"
 canonical_url: "/blog/automate-medical-document-processing"
 ---

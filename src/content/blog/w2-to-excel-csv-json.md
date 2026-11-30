@@ -6,7 +6,8 @@ category: ocr-software
 author: FormX
 date: 2026-07-07
 lastmod: 2026-07-07
-featured_image: "/images/blog/w2-to-excel-csv-json-hero.png"
+featured_image: "/images/blog/w2-to-excel-csv-json-hero.webp"
+og_image: "/images/blog/w2-to-excel-csv-json-hero.png"
 featured_image_alt: "W-2 to Excel, CSV, and JSON: How to Extract and Convert W-2 Data"
 canonical_url: "/blog/w2-to-excel-csv-json/"
 draft: false

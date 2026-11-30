@@ -6,7 +6,8 @@ category: guide
 author: FormX
 date: 2025-02-10
 lastmod: 2024-03-28
-featured_image: "/images/blog/65094918809dcaff09ff2c8f_man-writing-cheque.jpeg"
+featured_image: "/images/blog/65094918809dcaff09ff2c8f_man-writing-cheque.webp"
+og_image: "/images/blog/65094918809dcaff09ff2c8f_man-writing-cheque.jpeg"
 featured_image_alt: "Impact of Intelligent Character Recognition (ICR) In Modern Business"
 canonical_url: "/blog/intelligent-character-recognition/"
 ---

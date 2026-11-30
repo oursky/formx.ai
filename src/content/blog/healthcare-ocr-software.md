@@ -5,7 +5,8 @@ excerpt: "Healthcare OCR software converts scanned and handwritten medical docum
 category: ocr-software
 author: FormX
 date: 2026-06-14
-featured_image: "/images/blog/healthcare-ocr-software.png"
+featured_image: "/images/blog/healthcare-ocr-software.webp"
+og_image: "/images/blog/healthcare-ocr-software.png"
 featured_image_alt: "Healthcare OCR Software"
 canonical_url: "/blog/healthcare-ocr-software"
 ---

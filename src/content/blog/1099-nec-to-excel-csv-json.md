@@ -6,7 +6,8 @@ category: ocr-software
 author: FormX
 date: 2026-07-07
 lastmod: 2026-07-07
-featured_image: "/images/blog/1099-nec-to-excel-csv-json-hero.png"
+featured_image: "/images/blog/1099-nec-to-excel-csv-json-hero.webp"
+og_image: "/images/blog/1099-nec-to-excel-csv-json-hero.png"
 featured_image_alt: "1099-NEC to Excel, CSV, and JSON: Extract and Convert 1099-NEC Data"
 canonical_url: "/blog/1099-nec-to-excel-csv-json/"
 draft: false

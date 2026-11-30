@@ -6,7 +6,8 @@ category: automation
 author: FormX
 date: 2026-04-14
 lastmod: 2026-04-13
-featured_image: "/images/blog/6808b068380604abee5f84e3_Cross-Border-Invoice-Processing-Made-Simple.jpeg"
+featured_image: "/images/blog/6808b068380604abee5f84e3_Cross-Border-Invoice-Processing-Made-Simple.webp"
+og_image: "/images/blog/6808b068380604abee5f84e3_Cross-Border-Invoice-Processing-Made-Simple.jpeg"
 featured_image_alt: "Cross-Border Invoice Processing Made Simple"
 canonical_url: "/blog/cross-border-invoice-processing-made-simple/"
 ---
@@ -29,7 +30,7 @@ Streamline invoicing with automated multi-currency systems.
 
 VAT, GST, and other tax regulations differ significantly between countries. Invoices must include the correct tax rates and required information to comply with local laws. Automated solutions can help apply the appropriate tax rules based on the countries involved in each transaction.
 
-![Hand holding wooden blocks labeled GST, HST, and VAT.](/images/blog/proxyimage-6808b06e.jpeg)
+![Hand holding wooden blocks labeled GST, HST, and VAT.](/images/blog/proxyimage-6808b06e.webp)
 
 Navigating global tax rules with automated solutions.
 
@@ -67,7 +68,7 @@ Cloud tools simplify invoice management for global teams.
 
 Seamless integration between invoice processing tools and enterprise resource planning (ERP) systems ensures data flows smoothly between applications, reducing errors and providing real-time visibility into global financial operations.
 
-![Person using calculator with invoices and financial data on screens.](/images/blog/proxyimage-6808b06e.jpeg)
+![Person using calculator with invoices and financial data on screens.](/images/blog/proxyimage-6808b06e.webp)
 
 Streamlined tools enhance financial data accuracy and flow.
 
