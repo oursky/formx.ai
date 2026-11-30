@@ -7378,6 +7378,7 @@ figcaption {
     padding-top: 80px;
     padding-bottom: 80px;
   }
+  ._2-block-grid,
   ._2-block-grid.gap-32 {
     grid-template-columns: 1fr;
   }
@@ -7888,7 +7889,7 @@ figcaption {
   }
   .footer-menu-links-wrapper {
     margin-bottom: 30px;
-    margin-right: 40px;
+    margin-right: 0;
   }
   .footer-menu-list.mg-right-responsive {
     margin-right: 0;

@@ -167,7 +167,7 @@ import PageLayout from '@/layouts/PageLayout.astro';
   </div>
 
   <!-- Testimonials slider -->
-  <div class="section">
+  <div class="section testimonials-section">
     <div class="container-default heading-content w-container">
       <div class="_2-block-flex carousel">
         <div class="_2-block-flex-content gap-16px basis-33">
@@ -280,6 +280,9 @@ import PageLayout from '@/layouts/PageLayout.astro';
     scrollbar-width: none;
   }
   .w-slider-mask::-webkit-scrollbar { display: none; }
+  /* Slides overflow the mask on purpose (next slide peeks in); clip them at the
+     section edge so they don't widen the page on mobile. */
+  .testimonials-section { overflow-x: clip; }
   .w-slide {
     flex: 0 0 100%;
     scroll-snap-align: start;

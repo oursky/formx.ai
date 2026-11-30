@@ -42,6 +42,13 @@ const { title, heading, description = '', canonicalUrl } = Astro.props;
   .legal-content :global(h5) {
     margin-top: 14px;
   }
+  /* Long URLs / identifiers: break only when they would overflow the line */
+  .legal-content {
+    overflow-wrap: break-word;
+  }
+  .legal-content :global(table) {
+    overflow-wrap: normal; /* keep table column sizing; tables scroll instead */
+  }
   .legal-content :global(p) {
     margin-bottom: 16px;
   }
@@ -50,6 +57,14 @@ const { title, heading, description = '', canonicalUrl } = Astro.props;
     border-collapse: collapse;
     margin: 16px 0;
     font-size: 15px;
+  }
+  /* Wide tables (e.g. sub-processors) scroll inside their own box on small screens */
+  @media screen and (max-width: 991px) {
+    .legal-content :global(table) {
+      display: block;
+      max-width: 100%;
+      overflow-x: auto;
+    }
   }
   .legal-content :global(th),
   .legal-content :global(td) {
