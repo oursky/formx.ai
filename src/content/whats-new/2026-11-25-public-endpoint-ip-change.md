@@ -24,7 +24,7 @@ During and after the cutover window, some DNS resolvers may still return the pre
 
 Add the **new** IP for each region you use.
 
-### Global default
+### Taiwan (`tw-gcp`) (Default)
 
 ```text
 Previous: 35.201.226.173
