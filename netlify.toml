@@ -3,16 +3,17 @@
   publish = "dist"
 
 # ---------------------------------------------------------------------------
-# Cache headers — hashed Astro assets are immutable (content-addressed)
+# Cache headers
+#
+# ORDER MATTERS: when several rules set the same header for a path, the one
+# listed LAST wins. The catch-all "/*" must come first, and more specific
+# rules after it. (With "/*" after "/_astro/*", hashed CSS/JS/fonts were
+# served with max-age=0 instead of immutable.)
 # ---------------------------------------------------------------------------
 
-[[headers]]
-  for = "/_astro/*"
-  [headers.values]
-    Cache-Control = "public, max-age=31536000, immutable"
-
-# HTML pages: browsers always revalidate via ETag (304 on hit), CDN caches until next deploy.
-# Netlify atomic deploys purge all "durable" entries automatically — no staleness risk.
+# HTML pages (and anything not matched below): browsers always revalidate via
+# ETag (304 on hit), CDN caches until next deploy. Netlify atomic deploys purge
+# all "durable" entries automatically — no staleness risk.
 [[headers]]
   for = "/*"
   [headers.values]
@@ -27,7 +28,14 @@
     Cache-Control = "public, max-age=0, must-revalidate"
     Netlify-CDN-Cache-Control = "public, durable, s-maxage=31536000"
 
-# Self-hosted fonts (if added later) — filenames will be fingerprinted, so immutable is safe.
+# Hashed Astro assets (CSS, JS, self-hosted fonts) are content-addressed: a
+# change gets a new filename, so they can be cached for a year.
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+# Files in /public/fonts/ must have a version in their filename for this to be safe.
 [[headers]]
   for = "/fonts/*"
   [headers.values]
